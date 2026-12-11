@@ -209,6 +209,23 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
 
+### What changed in 1.2.0 (Renovue Test)
+
+Daylight. The 3D view now shows your home at any time of day.
+
+- **Sun and sky.** The sun moves across the sky as it does in Singapore: up in the east about 7 am, nearly overhead at 1 pm, down in the west about 7:10 pm. It throws a patch of sunlight through each window, with the shadows of the window frame, and that patch lights up the ceiling and walls around it. Towards sunset the light turns warm.
+- **Time of day.** Open **Camera** on the 3D view's bar: drag the time slider (5 am to 11 pm) or pick *Morning*, *Noon*, *Afternoon*, *Sunset* or *Night*. At night the home is lit by its light fittings, as before.
+- **Weather.** *Sunny*, *Partly cloudy* (softer sun) or *Overcast* (no direct sun, even light).
+- **Which way your home faces.** A **compass** sits at the bottom-right of the plan. Drag its needle to where north is and the sun follows: an east-facing living room gets morning sun, a west-facing one gets the afternoon. Double-click it to put north back at the top. The small sun on the compass shows where the sun is at the time you chose.
+- **Each preset keeps its own time and weather**, so you can compare a morning look with an evening one.
+- **Curtains matter.** Heavy curtains and blinds block the sun; sheer curtains glow.
+- **A view outside.** Windows show a sky with clouds instead of a blank.
+- **A new plan is lit straight away.** Draw a room, add a window, and the 3D view already has daylight; you do not need to place light fittings first.
+- **Faster edits.** Changing a finish updates the 3D view in about half the time.
+- Fixed: opening a project saved with an earlier version could add an extra preset named *… (unsaved changes)* that you had not made. It no longer does.
+
+Projects saved with earlier versions open as before. They start at 10 am on a sunny day with north at the top of the plan; set the compass to match your home.
+
 ### What changed in 1.1.0 (Renovue Test)
 
 The live 3D view is lit like a real room.
@@ -216,7 +233,7 @@ The live 3D view is lit like a real room.
 - **Bounce light and soft shading.** Light reflects between surfaces and picks up a little of their colour; corners, and the undersides of cabinets, are softly shaded. Before, every unlit surface was the same flat grey.
 - **White reads as white.** Brightness and colour balance are now measured from the room itself, the way a camera meters a scene, so white walls under warm lamps look white instead of grey or orange.
 - **Reflections and glow.** Polished stone, glass, metal and lacquer reflect the room. Light fittings and LED strips look lit and glow a little.
-- **A sky outside.** Windows and the front door look out on a sky (night for now; daylight with a time-of-day control is the next piece of work) instead of a checkerboard.
+- **A sky outside.** Windows and the front door look out on a sky instead of a checkerboard (a night sky in 1.1.0; daylight arrived in 1.2.0).
 - **3D view quality** in the Settings menu: *Automatic* (measures your computer and picks), *High*, *Medium*, *Low*.
 - **Skirting.** Click a skirting board in the 3D view to change its height, thickness, **profile** (square, bevelled, rounded, classic) and finish.
 - **Doors** have a frame and architrave in the door's own finish instead of a thin black outline.
