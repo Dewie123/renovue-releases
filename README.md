@@ -48,7 +48,7 @@ If in doubt, use **Renovue**. Renovue Test is a separate app with its own data, 
 | | Minimum |
 |---|---|
 | Operating system | Windows 10 or Windows 11, **64-bit** |
-| Graphics | a GPU with **WebGPU** support: any reasonably recent NVIDIA, AMD or Intel graphics with up-to-date drivers. Integrated graphics works; a dedicated GPU makes *Accurate* (path-traced) rendering much faster. |
+| Graphics | a GPU with **WebGPU** support: any reasonably recent NVIDIA, AMD or Intel graphics with up-to-date drivers. Integrated graphics works: Renovue measures the computer and lowers the 3D view quality by itself if it needs to (you can also set it in **Settings › 3D view quality**). A dedicated GPU gives the full lighting effects smoothly. |
 | Memory | 8 GB RAM (16 GB recommended for large projects with many photo materials) |
 | Disk | about 500 MB for the app, plus space for your projects |
 | Screen | 1600 × 900 or larger recommended |
@@ -189,7 +189,7 @@ The output must match the `sha512:` line in the release's `.yml`.
 | *"Windows protected your PC"* | See [above](#the-windows-protected-your-pc-warning): **More info → Run anyway**. |
 | The download is blocked by the browser | Choose **Keep** / **Keep anyway** in the browser's downloads list. |
 | The 3D view stays black or shows an error | Update your graphics driver from NVIDIA / AMD / Intel. Make sure Windows is up to date. |
-| The 3D view is slow | Turn off **Accurate** in the 3D bar; close other GPU-heavy apps; on laptops, plug in and use the dedicated GPU. |
+| The 3D view is slow | Open **Settings › 3D view quality** and choose **Medium** or **Low** (*Automatic* normally does this for you a few seconds after a home is on screen). Close other GPU-heavy apps; on laptops, plug in and use the dedicated GPU. |
 | No update arrives | **Help → About** shows the status. Check your internet connection; see `updates.log` in `%APPDATA%\Renovue`. |
 | *"Saved by a newer version of Renovue"* | The file was saved by a newer version (often Renovue Test). Update Renovue, or open it in Renovue Test. |
 | Double-clicking a `.reno` opens nothing / the wrong app | Right-click the file → **Open with → Choose another app → Renovue**, tick *Always use this app*. |
@@ -208,6 +208,22 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Small changes and fixes | the last | 1.0.0 → 1.0.1 |
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
+
+### What changed in 1.1.0 (Renovue Test)
+
+The live 3D view is lit like a real room.
+
+- **Bounce light and soft shading.** Light reflects between surfaces and picks up a little of their colour; corners, and the undersides of cabinets, are softly shaded. Before, every unlit surface was the same flat grey.
+- **White reads as white.** Brightness and colour balance are now measured from the room itself, the way a camera meters a scene, so white walls under warm lamps look white instead of grey or orange.
+- **Reflections and glow.** Polished stone, glass, metal and lacquer reflect the room. Light fittings and LED strips look lit and glow a little.
+- **A sky outside.** Windows and the front door look out on a sky (night for now; daylight with a time-of-day control is the next piece of work) instead of a checkerboard.
+- **3D view quality** in the Settings menu: *Automatic* (measures your computer and picks), *High*, *Medium*, *Low*.
+- **Skirting.** Click a skirting board in the 3D view to change its height, thickness, **profile** (square, bevelled, rounded, classic) and finish.
+- **Doors** have a frame and architrave in the door's own finish instead of a thin black outline.
+- **Timber floors** have a softer, more natural grain and no longer look striped.
+- The *Bounce light* slider in the Camera settings is gone: bounce light is measured now.
+
+Projects saved with earlier versions open as before.
 
 Renovue and Renovue Test share one sequence: a test build gets the next number, and a Renovue release ships a version that was tested first, under the same number. Only the newest test build is kept here. Older builds were numbered `0.1.0` and `0.1.1-test.<date><time>`; installed copies of those update to 1.0.0 and later as usual.
 
