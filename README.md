@@ -1,2 +1,206 @@
-# renovue-releases
-Installers and update feeds for Renovue (Windows). Releases only; the source code is private.
+# Renovue: downloads
+
+**See your renovation before it's built.**
+
+Renovue is a Windows desktop app for planning the interior renovation of a home. Draw your floor plan to scale, choose real finishes from photos (paint, tiles, vinyl, cement, timber, stone…), add lighting, built-in carpentry, kitchens and bathrooms, and walk through an accurate 3D render of the finished home.
+
+This repository only hosts the **installers** and the **update feeds** that installed copies of Renovue check. The source code is private.
+
+---
+
+## Contents
+
+1. [Which installer do I want?](#which-installer-do-i-want)
+2. [System requirements](#system-requirements)
+3. [Download](#download)
+4. [Install, step by step](#install-step-by-step)
+5. [The "Windows protected your PC" warning](#the-windows-protected-your-pc-warning)
+6. [Updates](#updates)
+7. [Renovue and Renovue Test side by side](#renovue-and-renovue-test-side-by-side)
+8. [Your projects and your data](#your-projects-and-your-data)
+9. [Uninstall](#uninstall)
+10. [Checking a download](#checking-a-download)
+11. [Privacy](#privacy)
+12. [Troubleshooting](#troubleshooting)
+13. [Release history](#release-history)
+
+---
+
+## Which installer do I want?
+
+| | **Renovue** | **Renovue Test** |
+|---|---|---|
+| For | everyday use | trying the newest changes before they are released |
+| File | `Renovue_Installer.exe` | `Renovue_Test_Installer.exe` |
+| Where | the release marked **Latest** | the pre-release **test-latest** |
+| Stability | released versions | may contain unfinished work |
+| Updates to | new Renovue releases | every new test build |
+| Looks like | normal icon | icon with an orange **TEST** band, **TEST** badge in the title bar |
+
+If in doubt, use **Renovue**. Renovue Test is a separate app with its own data, so trying it can't harm your normal setup.
+
+> **No full release yet?** If there is no release marked *Latest* on the [Releases page](../../releases), only the Test app is available for now.
+
+---
+
+## System requirements
+
+| | Minimum |
+|---|---|
+| Operating system | Windows 10 or Windows 11, **64-bit** |
+| Graphics | a GPU with **WebGPU** support: any reasonably recent NVIDIA, AMD or Intel graphics with up-to-date drivers. Integrated graphics works; a dedicated GPU makes *Accurate* (path-traced) rendering much faster. |
+| Memory | 8 GB RAM (16 GB recommended for large projects with many photo materials) |
+| Disk | about 500 MB for the app, plus space for your projects |
+| Screen | 1600 × 900 or larger recommended |
+| Internet | only for downloading and for update checks. Renovue works fully offline. |
+| Admin rights | **not needed**: Renovue installs for your Windows user only |
+
+---
+
+## Download
+
+**Renovue Test (current test build):**
+<https://github.com/Dewie123/renovue-releases/releases/download/test-latest/Renovue_Test_Installer.exe>
+
+**Renovue (latest release):**
+<https://github.com/Dewie123/renovue-releases/releases/latest/download/Renovue_Installer.exe>
+(works once a full release has been published)
+
+These links always point at the newest build. You can also open the [Releases page](../../releases), expand **Assets** under a release and click the `.exe`.
+
+Only download the `.exe`. The `.yml` and `.blockmap` files next to it are for the app's automatic updater; you don't need them.
+
+---
+
+## Install, step by step
+
+1. **Download** the installer (about 125 MB). Your browser may ask whether to keep the file: choose **Keep**.
+2. **Run it** from your Downloads folder. If Windows shows *"Windows protected your PC"*, see [the next section](#the-windows-protected-your-pc-warning).
+3. **Welcome:** click **Next**.
+4. **Choose Install Location:** the default is `C:\Users\<you>\AppData\Local\Programs\Renovue` (or `…\Renovue Test`). Change it if you like, then **Install**.
+5. **Installing:** a progress bar shows the files being installed (usually under a minute).
+6. **Finish:** leave **Run Renovue** ticked and click **Finish**.
+
+You'll get a **desktop shortcut** and a **Start menu** entry. The first start takes a few seconds while the 3D view sets up the graphics card. The 3D panel can show "0 fps" briefly; that's normal.
+
+Installing the same app again (for example a newer installer) upgrades it in place and keeps your settings.
+
+---
+
+## The "Windows protected your PC" warning
+
+Renovue's installers are **not code-signed**. Signing requires a paid certificate, which this personal project doesn't use. Because of that, Microsoft Defender SmartScreen may show:
+
+> **Windows protected your PC**
+> Microsoft Defender SmartScreen prevented an unrecognised app from starting.
+
+To continue:
+
+1. Click **More info**.
+2. Check that the app name is `Renovue_Installer.exe` / `Renovue_Test_Installer.exe`.
+3. Click **Run anyway**.
+
+Only do this for files downloaded from **this repository** (`github.com/Dewie123/renovue-releases`). To be extra sure the file is genuine, compare its checksum ([Checking a download](#checking-a-download)).
+
+---
+
+## Updates
+
+You don't need to download new versions by hand. Installed apps **update themselves**:
+
+1. About 8 seconds after you start the app, and every 4 hours while it's open, it checks this repository for a newer version.
+   - Renovue checks the release marked **Latest** (`latest.yml`).
+   - Renovue Test checks the pre-release **test-latest** (`test.yml`).
+2. A newer version **downloads in the background** while you keep working.
+3. When it's ready, a notice appears at the bottom: **"Renovue X.Y.Z is ready to install · Restart now"**.
+   - **Restart now:** if you have unsaved changes, Renovue first asks whether to save them. Then it closes, installs the update (no wizard) and opens again.
+   - **Ignore it:** the update installs automatically the next time you close Renovue.
+4. **Help → About Renovue** shows your version, your channel (Production / Test) and the update status. **Help → Check for updates** checks immediately.
+
+Updates never touch your project files, recent-files list or settings.
+
+If an update fails (for example no internet), the app keeps working and tries again later. Details are written to `updates.log` in the app's data folder (see below).
+
+---
+
+## Renovue and Renovue Test side by side
+
+Renovue and Renovue Test are **two separate apps**. You can install both at the same time:
+
+| | Renovue | Renovue Test |
+|---|---|---|
+| Start menu / desktop | "Renovue" | "Renovue Test" |
+| Program folder | `%LOCALAPPDATA%\Programs\Renovue` | `%LOCALAPPDATA%\Programs\Renovue Test` |
+| Settings, recent files, crash recovery | `%APPDATA%\Renovue` | `%APPDATA%\Renovue Test` |
+| Opens `.reno` files on double-click | **yes** | no (use *File → Open*) |
+
+Both can open the same `.reno` project files. One caution: if **Renovue Test** saves a project in a newer file format, an older **Renovue** will say *"saved by a newer version, update the app"* rather than open it. Nothing is damaged; update Renovue or keep using Test for that file.
+
+---
+
+## Your projects and your data
+
+- **Projects** are `.reno` files, saved wherever you choose (*File → Save*, `Ctrl+S`). A `.reno` file contains the plan, all finishes including your material photos, presets and a preview thumbnail: one file to copy, back up or email.
+- **Safe saving:** each save writes a temporary file first and keeps the previous version next to it as `YourProject.reno.bak`.
+- **Crash recovery:** every 30 seconds Renovue keeps a recovery copy of your work in its data folder. If the app closes unexpectedly, the next start offers **Restore unsaved work?**.
+- **Recent files:** *File → Recent* and the Windows jump list.
+- Back up your `.reno` files like any other documents. The app's data folder holds only settings and recovery copies.
+
+---
+
+## Uninstall
+
+**Settings → Apps → Installed apps → Renovue (or Renovue Test) → Uninstall**, or *Control Panel → Programs and Features*.
+
+Uninstalling removes the program but **keeps** your projects (they're your files) and the app's data folder (settings, recent files, recovery copy). For a completely clean removal, also delete:
+
+- `%APPDATA%\Renovue` (or `%APPDATA%\Renovue Test`)
+- `%LOCALAPPDATA%\renovue-updater` (or `%LOCALAPPDATA%\renovue-test-updater`)
+
+(Paste these into the File Explorer address bar.)
+
+---
+
+## Checking a download
+
+Each release includes a `.yml` file (`latest.yml` or `test.yml`) with the installer's **SHA-512** checksum (base64), the same value the updater uses to verify downloads. To check a file you downloaded, run in PowerShell:
+
+```powershell
+$f = "$env:USERPROFILE\Downloads\Renovue_Installer.exe"   # or Renovue_Test_Installer.exe
+[Convert]::ToBase64String([Security.Cryptography.SHA512]::Create().ComputeHash([IO.File]::ReadAllBytes($f)))
+```
+
+The output must match the `sha512:` line in the release's `.yml`.
+
+---
+
+## Privacy
+
+- Renovue has **no accounts, no telemetry and no analytics**.
+- The only network requests are **update checks and update downloads** from `github.com/Dewie123/renovue-releases` (standard GitHub release downloads; GitHub sees an ordinary download request).
+- Your projects and photos stay on your computer.
+
+---
+
+## Troubleshooting
+
+| Problem | What to do |
+|---|---|
+| *"Windows protected your PC"* | See [above](#the-windows-protected-your-pc-warning): **More info → Run anyway**. |
+| The download is blocked by the browser | Choose **Keep** / **Keep anyway** in the browser's downloads list. |
+| The 3D view stays black or shows an error | Update your graphics driver from NVIDIA / AMD / Intel. Make sure Windows is up to date. |
+| The 3D view is slow | Turn off **Accurate** in the 3D bar; close other GPU-heavy apps; on laptops, plug in and use the dedicated GPU. |
+| No update arrives | **Help → About** shows the status. Check your internet connection; see `updates.log` in `%APPDATA%\Renovue`. |
+| *"Saved by a newer version of Renovue"* | The file was saved by a newer version (often Renovue Test). Update Renovue, or open it in Renovue Test. |
+| Double-clicking a `.reno` opens nothing / the wrong app | Right-click the file → **Open with → Choose another app → Renovue**, tick *Always use this app*. |
+| Lost work after a crash | Start Renovue again and choose **Restore** when asked. Also look for `YourProject.reno.bak` next to your file. |
+
+---
+
+## Release history
+
+See the [Releases page](../../releases). Each release lists its changes. Renovue releases are numbered `X.Y.Z` (for example `0.1.0`). Test builds are numbered `X.Y.Z-test.<date><time>` (UTC), for example `0.1.1-test.202612121530`, and only the newest test build is kept.
+
+---
+
+© 2026 Dewie123. All rights reserved. Renovue is provided as-is, without warranty.
