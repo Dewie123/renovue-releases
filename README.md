@@ -212,6 +212,30 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
 
+### What changed in 1.5.0 (Renovue Test)
+
+Four furnished sample homes. The single sample flat is gone; the app now opens on four complete homes, so you can see what a finished renovation looks like in four different styles before drawing a line of your own.
+
+- **Four homes, four styles, four HDB flat types.** Open **Presets** on the left rail and click one:
+  - **Modern Organic** in a 4-room flat: a travertine wall, natural oak, a curved bouclé sofa, jute, cane chairs, olive trees, in low afternoon sun.
+  - **Contemporary Luxury** in a 5-room flat: backlit honey onyx, a marble floor, walnut, black lacquer and brass, a velvet sofa, cove lighting round the ceiling, just after sunset.
+  - **Warm Modern Vintage** in a 3-room flat: walnut panelling under olive paint, herringbone oak, an emerald velvet sofa, a Persian rug, a ceiling fan, in the early evening.
+  - **Wabi-sabi Japandi** in a 2-room Flexi flat: limewash walls, a microcement floor, pale ash, paper lights, timber beams, a shoji screen, on a soft morning.
+- **Every room is done**, not only the living room: kitchen with hob, hood, sink and fridge, service yard, bathrooms, bedrooms with wardrobes, a study, the household shelter, curtains, lights, switches and sockets.
+- **The plan matches the home.** Each home has its full 2D plan beside the 3D view: rooms named with their areas, doors, windows, furniture, lights and power points. Layouts follow real HDB flats of each type (household shelter beside the main door, bedrooms in a row along the window wall, kitchen off the dining area).
+- **Each home has its own time of day and weather**, and its own picture in the Presets panel. Clicking a home takes the 3D view to a good spot inside it.
+- **They are yours to change.** Move the furniture, repaint, try a different floor, render a photo. **File ▸ Open sample homes** brings back the originals at any time.
+- **Compare** (in Presets) shows the four side by side. Because they are different homes in different light, each is now shown at its own brightness; options of the same home are still compared at one shared brightness, as before.
+
+Fixed in this version:
+
+- A thin bright line where some walls met the ceiling on sunny days.
+- Mirrors and taps in bathrooms looked black in the 3D view; they now reflect the room.
+
+Good to know: the sample homes are much fuller than the old sample flat, so the 3D view works harder. On a laptop without a separate graphics card, the app measures your computer and lowers the 3D quality by itself; you can also choose *Low* yourself under **Settings ▸ 3D view quality** if moving around feels slow.
+
+Projects saved with earlier versions open as before.
+
 ### What changed in 1.4.0 (Renovue Test)
 
 Render photo. The 3D view can now be turned into a photo-realistic picture of your home.
