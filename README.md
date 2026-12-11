@@ -140,7 +140,7 @@ Both can open the same `.reno` project files. One caution: if **Renovue Test** s
 
 ## Your projects and your data
 
-- **Projects** are `.reno` files, saved wherever you choose (*File → Save*, `Ctrl+S`). A `.reno` file contains the plan, all finishes including your material photos, presets and a preview thumbnail: one file to copy, back up or email.
+- **Projects** are `.reno` files, saved wherever you choose (*File → Save*, `Ctrl+S`). A `.reno` file contains the plan, all finishes including your material photos, presets, the photos you have rendered and a preview thumbnail: one file to copy, back up or email.
 - **Safe saving:** each save writes a temporary file first and keeps the previous version next to it as `YourProject.reno.bak`.
 - **Crash recovery:** every 30 seconds Renovue keeps a recovery copy of your work in its data folder. If the app closes unexpectedly, the next start offers **Restore unsaved work?**.
 - **Recent files:** *File → Recent* and the Windows jump list.
@@ -193,6 +193,9 @@ The output must match the `sha512:` line in the release's `.yml`.
 | No update arrives | **Help → About** shows the status. Check your internet connection; see `updates.log` in `%APPDATA%\Renovue`. |
 | *"Saved by a newer version of Renovue"* | The file was saved by a newer version (often Renovue Test). Update Renovue, or open it in Renovue Test. |
 | Double-clicking a `.reno` opens nothing / the wrong app | Right-click the file → **Open with → Choose another app → Renovue**, tick *Always use this app*. |
+| *Render photo* says the graphics cannot run it | Update your graphics driver (the photo renderer needs a feature called WebGPU). On an old computer, use *Keep a picture of the 3D view instead*. |
+| *Render photo* stops part-way | The graphics card most likely ran out of memory. Choose a smaller size and close other 3D programs. |
+| A rendered photo is too dark or too bright | Move the **Brightness** slider under the photo, then **Download**. Nothing is rendered again. |
 | Lost work after a crash | Start Renovue again and choose **Restore** when asked. Also look for `YourProject.reno.bak` next to your file. |
 
 ---
@@ -208,6 +211,24 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Small changes and fixes | the last | 1.0.0 → 1.0.1 |
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
+
+### What changed in 1.4.0 (Renovue Test)
+
+Render photo. The 3D view can now be turned into a photo-realistic picture of your home.
+
+- **Render ▸ Render photo…** takes a photo from exactly where the 3D view is looking, at the time of day, weather and lighting you have set. The live 3D view is quick and approximate; a photo follows the light as it really travels, so daylight fades as it gets further from the window, lamps and LED strips light what is near them, shadows are soft, the floor's colour warms the walls a little, and glass and polished stone reflect the room.
+- **Nothing happens until you say so.** The dialog first asks for the **shape** (as the 3D view, wide, classic, square or tall), the **size** (from 1280 to 3840 pixels on the long side) and the **quality** (Draft, Good or Best), and tells you roughly how long it will take on your computer. The photo is made only when you press **Render photo**.
+- **You can see how it is going.** The picture forms in front of you, with a **progress bar and the time left**. **Cancel** stops it at any moment. Closing the window while a photo is being made asks first, so a slip of the mouse does not throw away the work.
+- **Brightness without waiting.** Under the finished photo there is a Brightness slider. It re-exposes the photo straight away; nothing is rendered again.
+- **Download** saves the photo as a PNG wherever you choose.
+- **Your photos stay with the project.** Every photo is kept inside your `.reno` file (up to 30, newest first). Open **Render ▸ Photos** to look at them again, download them or delete them. They are not tied to a preset, so switching presets keeps them, and Undo never removes a photo.
+- **If your computer cannot do it**, the app says so in plain words and offers to keep a picture of the live 3D view instead.
+
+How long does a photo take? On a desktop computer with a recent graphics card, about half a minute for a 1920-pixel photo at *Good* quality, and a few seconds for a small *Draft*. A laptop without a separate graphics card takes several times longer; start with *Small* and *Draft* to see. Larger sizes and *Best* quality take the longest.
+
+Good to know: in a daytime photo the view out of the window is bright white, as it is in a real interior photograph exposed for the room. A photo taken from above the ceiling leaves the roof off, like the live view.
+
+Projects saved with earlier versions open as before.
 
 ### What changed in 1.3.0 (Renovue Test)
 
