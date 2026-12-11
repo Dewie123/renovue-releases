@@ -209,6 +209,30 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
 
+### What changed in 1.3.0 (Renovue Test)
+
+Furniture. You can now furnish your home, not only build it.
+
+- **About 160 pieces, ready to place.** Open **Carpentry** on the left rail and scroll past the carpentry: *Seating*, *Tables*, *Beds*, *Storage & display*, *Rugs & cushions*, *Lamps & fans*, *Decor* and *Plants*. Each tile is a small picture of the real piece. Click one, then click in the plan.
+  - Sofas (straight, curved, low platform, L-shaped, buttoned leather), armchairs, dining chairs, benches, stools and poufs.
+  - Coffee, side, dining and console tables; nightstands; beds with pillows and a throw.
+  - Sideboards, bookshelves with books on them, lit display cabinets.
+  - Rugs (wool, jute, tatami, ribbed, Berber, Persian) and cushions.
+  - Table, floor, pendant and wall lamps; ceiling fans.
+  - Vases with branches or flowers, books, sculptures, framed artwork in ten styles, mirrors, a television, folding screens.
+  - Plants: olive tree, fiddle-leaf fig, palm, monstera, snake plant, fern, bonsai and more.
+- **Lamps light the room.** A lamp from the catalogue gives real light, at its own brightness and warmth, and its shade glows. Select it to switch it off, dim it or change its colour temperature. Try *Night* in the Camera menu with a few lamps on.
+- **Make each piece yours.** Select a piece to change its size, its shape (a sofa can become curved or L-shaped, a table round) and the finish of every part. *Save to My carpentry* keeps your version for next time. Furniture turns in 15° steps.
+- **Furniture stays where you put it.** Chairs, tables, rugs, lamps and plants do not jump to the nearest wall. Sofas, beds, sideboards and things that hang on a wall still back onto one.
+- **About 65 new finishes** in Materials: bouclé, linen, velvet and leather; jute and rugs; cane; solid oak, walnut, ash and teak; white, black, brown and green marble; onyx; travertine; limewash and Venetian plaster; bronze; tinted glass; paper; ceramics. Fabric now has the soft sheen of real cloth.
+- **The plan reads like a furnished drawing.** Every piece is drawn from above in its true shape: round tables are circles, a curved sofa is a crescent, rugs sit under the furniture, pendants and fans are dashed.
+- **Exports.** In the DXF plan, furniture is on its own layer (`FURNITURE`) so a contractor can switch it off. It is not counted as carpentry.
+- Fixed: a thin bright line along the top of a wall in sunlight.
+
+Projects saved with earlier versions open as before, and the new finishes are added to them.
+
+Good to know: the first time you add a lamp to a home, the 3D view pauses for a few seconds while it works out the new lighting. After that, moving or dimming lamps is immediate.
+
 ### What changed in 1.2.0 (Renovue Test)
 
 Daylight. The 3D view now shows your home at any time of day.
