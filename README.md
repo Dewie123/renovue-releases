@@ -199,7 +199,17 @@ The output must match the `sha512:` line in the release's `.yml`.
 
 ## Release history
 
-See the [Releases page](../../releases). Each release lists its changes. Renovue releases are numbered `X.Y.Z` (for example `0.1.0`). Test builds are numbered `X.Y.Z-test.<date><time>` (UTC), for example `0.1.1-test.202612121530`, and only the newest test build is kept.
+See the [Releases page](../../releases). Each release lists its changes.
+
+Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbered **`vX.Y.Z`** with no suffix:
+
+| Change | Number that goes up | Example |
+|---|---|---|
+| Small changes and fixes | the last | 1.0.0 → 1.0.1 |
+| Large changes and new features | the middle | 1.0.1 → 1.1.0 |
+| A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
+
+Renovue and Renovue Test share one sequence: a test build gets the next number, and a Renovue release ships a version that was tested first, under the same number. Only the newest test build is kept here. Older builds were numbered `0.1.0` and `0.1.1-test.<date><time>`; installed copies of those update to 1.0.0 and later as usual.
 
 ---
 
