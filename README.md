@@ -212,6 +212,13 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
 
+### What changed in 1.5.3 (Renovue Test)
+
+A fix for naming rooms.
+
+- **The Name tool works.** Before, choosing **Name** and clicking in the plan did nothing in the installed app. Now a box opens in the plan where you clicked: type the room's name (or pick one from the list, such as Kitchen or Master bedroom) and press Enter. Press Esc to cancel.
+- **Clicking a room that already has a name renames it.** A room drawn with the Room tool starts out called "Room"; click inside it with Name to give it its real name. Before, this would have put a second name on top of the first.
+
 ### What changed in 1.5.2 (Renovue Test)
 
 A fix for the 3D view turning white while you draw.
