@@ -212,6 +212,13 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
 
+### What changed in 1.5.2 (Renovue Test)
+
+A fix for the 3D view turning white while you draw.
+
+- **The 3D view no longer burns out to a white shape when you draw rooms in an empty project.** Rooms that have no window and no lamp yet have no light of their own, and the automatic brightness kept turning itself up after every wall you drew, until the whole home was plain white. The brightness now has a limit, and a room with no light of its own is shown under a plain, even work light so you can see its floor and walls while you are still drawing. As soon as the room has a window or a lamp, the work light fades out and the room is lit by its own light, as before. Furnished homes, including the four sample homes, look exactly as they did.
+- **The Walk button no longer stays lit after you press Top.** Before, Walk stayed highlighted over the top view and the next click on it did nothing.
+
 ### What changed in 1.5.0 (Renovue Test)
 
 Four furnished sample homes. The single sample flat is gone; the app now opens on four complete homes, so you can see what a finished renovation looks like in four different styles before drawing a line of your own.
