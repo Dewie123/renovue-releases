@@ -212,6 +212,13 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
 
+### What changed in 1.5.4 (Renovue Test)
+
+A refuse chute for your plan.
+
+- **Carpentry has a new section, Others, with a Refuse chute.** Open **Carpentry**, find **Others** (or type "refuse" in the search box), click **Refuse chute**, then click in the plan where it stands, usually a corner of the kitchen or service yard. In the plan it is drawn the way HDB floor plans draw it: a square crossed corner to corner with the words REFUSE CHUTE, and a small box for the hopper. In 3D it is a shaft from floor to ceiling with a stainless steel hopper door.
+- **You can set it up to match your flat:** the size of the shaft, which face the hopper is on (front, left, right, or none), how high the hopper is, and the wall finish of the shaft. It is not counted in the carpentry quantities, because it is part of the building.
+
 ### What changed in 1.5.3 (Renovue Test)
 
 A fix for naming rooms.
