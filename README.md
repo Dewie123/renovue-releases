@@ -15,15 +15,16 @@ This repository only hosts the **installers** and the **update feeds** that inst
 3. [System requirements](#system-requirements)
 4. [Download](#download)
 5. [Install, step by step](#install-step-by-step)
-6. [The "Windows protected your PC" warning](#the-windows-protected-your-pc-warning)
-7. [Updates](#updates)
-8. [Renovue and Renovue Test side by side](#renovue-and-renovue-test-side-by-side)
-9. [Your projects and your data](#your-projects-and-your-data)
-10. [Uninstall](#uninstall)
-11. [Checking a download](#checking-a-download)
-12. [Privacy](#privacy)
-13. [Troubleshooting](#troubleshooting)
-14. [Release history](#release-history)
+6. [Signing in](#signing-in)
+7. [The "Windows protected your PC" warning](#the-windows-protected-your-pc-warning)
+8. [Updates](#updates)
+9. [Renovue and Renovue Test side by side](#renovue-and-renovue-test-side-by-side)
+10. [Your projects and your data](#your-projects-and-your-data)
+11. [Uninstall](#uninstall)
+12. [Checking a download](#checking-a-download)
+13. [Privacy](#privacy)
+14. [Troubleshooting](#troubleshooting)
+15. [Release history](#release-history)
 
 ---
 
@@ -108,7 +109,8 @@ Everything in the app as of version 2.0.0.
 
 ### The app
 
-- **Guided tour** the first time the app is opened, replayable from the Help menu.
+- **Sign-in** (from version 2.2.0): Renovue asks you to sign in, with Google or with a code sent to your email address. It is free for your own home. See [Signing in](#signing-in).
+- **Guided tour** the first time the app is opened and each time you sign in (it can be switched off on the tour itself), replayable from the Help menu.
 - **Dark and light themes**, and a window layout where nothing jumps when a panel opens.
 - **`.reno` project files** with crash recovery, recent files, and **History** to preview and restore earlier versions.
 - **Undo** for every step.
@@ -143,7 +145,7 @@ If in doubt, use **Renovue**. Renovue Test is a separate app with its own data, 
 | Memory | 8 GB RAM (16 GB recommended for large projects with many photo materials) |
 | Disk | about 500 MB for the app, plus space for your projects |
 | Screen | 1600 × 900 or larger recommended |
-| Internet | only for downloading and for update checks. Renovue works fully offline. |
+| Internet | for downloading, for signing in, and for update checks. Once signed in, Renovue works without internet for up to 14 days at a time. |
 | Admin rights | **not needed**: Renovue installs for your Windows user only |
 
 ---
@@ -175,6 +177,22 @@ Only download the `.exe`. The `.yml` and `.blockmap` files next to it are for th
 You'll get a **desktop shortcut** and a **Start menu** entry. The first start takes a few seconds while the 3D view sets up the graphics card. The 3D panel can show "0 fps" briefly; that's normal.
 
 Installing the same app again (for example a newer installer) upgrades it in place and keeps your settings.
+
+---
+
+## Signing in
+
+From version **2.2.0**, Renovue opens on a sign-in screen. Renovue is free for personal use, and an account is how that is kept.
+
+1. Choose **Continue with Google** (Google opens in your browser, and you are brought back to Renovue) or **Continue with email** (type your address, then the 8-digit code that is emailed to you from `no-reply@renovue.dev`). There is no password either way.
+2. The first time, answer **Who is this for?** and agree to the terms of use and privacy policy. **My own home** is free. **Work for clients** is not open: designing or building for other people needs a commercial licence, which you ask for by writing to support@renovue.dev.
+3. Renovue opens, and the guided tour plays. Untick *Show this tour each time I sign in* on the tour if you do not want it again.
+
+You stay signed in on that PC. The **profile button** at the top right shows who is signed in and has **Sign out** and **Delete account**.
+
+- **Without internet:** once signed in, Renovue works offline for up to 14 days, then asks for a connection once to check your account.
+- **Your projects are not part of your account.** They are files on your PC. Signing out, or deleting your account, does not touch them.
+- **Updating from 2.1.0 or earlier:** the first start after the update shows the sign-in screen. Your projects, recent files and settings are all still there once you are in.
 
 ---
 
@@ -268,9 +286,11 @@ The output must match the `sha512:` line in the release's `.yml`.
 
 ## Privacy
 
-- Renovue has **no accounts, no telemetry and no analytics**.
-- The only network requests are **update checks and update downloads** from `github.com/Dewie123/renovue-releases` (standard GitHub release downloads; GitHub sees an ordinary download request).
-- Your projects and photos stay on your computer.
+- **Your projects and photos stay on your computer.** Nothing about your floor plans, designs, materials or pictures is sent anywhere.
+- Renovue has **no advertising, no telemetry and no analytics**.
+- From version 2.2.0 Renovue has **accounts**. An account holds your email address, your name if you sign in with Google, how you signed in, the dates you joined and were last checked, your plan, your answer to "Who is this for?", the terms you accepted, and a random identifier for each PC you use. It is kept on Amazon Web Services in Singapore and is used only to run your account and apply the licence. You can delete it from the profile button in the app.
+- The network requests Renovue makes are **signing in and checking your account** (`auth.renovue.dev`, `api.renovue.dev`, and Google if you choose it) and **update checks and update downloads** from `github.com/Dewie123/renovue-releases` (standard GitHub release downloads; GitHub sees an ordinary download request).
+- The full policy is at [renovue.dev/privacy.html](https://renovue.dev/privacy.html), and the terms of use at [renovue.dev/terms.html](https://renovue.dev/terms.html).
 
 ---
 
@@ -282,6 +302,10 @@ The output must match the `sha512:` line in the release's `.yml`.
 | The download is blocked by the browser | Choose **Keep** / **Keep anyway** in the browser's downloads list. |
 | The 3D view stays black or shows an error | Update your graphics driver from NVIDIA / AMD / Intel. Make sure Windows is up to date. |
 | The 3D view is slow | Open **Settings › 3D view quality** and choose **Medium** or **Low** (*Automatic* normally does this for you a few seconds after a home is on screen). Close other GPU-heavy apps; on laptops, plug in and use the dedicated GPU. |
+| The sign-in code does not arrive | Check the spam folder for an email from `no-reply@renovue.dev`, then choose **Send a new code**. Only the newest code works. |
+| Google does not bring me back to Renovue | Leave Renovue open while you sign in, and finish in the browser tab that Renovue opened. Close any second copy of Renovue and try again. |
+| *"Connect to the internet"* | Renovue has not been able to check your account for more than 14 days. Connect once and choose **Try again**. Your projects are untouched. |
+| *"This account is suspended"* | Write to support@renovue.dev. |
 | No update arrives | **Help → About** shows the status. Check your internet connection; see `updates.log` in `%APPDATA%\Renovue`. |
 | *"Saved by a newer version of Renovue"* | The file was saved by a newer version (often Renovue Test). Update Renovue, or open it in Renovue Test. |
 | Double-clicking a `.reno` opens nothing / the wrong app | Right-click the file → **Open with → Choose another app → Renovue**, tick *Always use this app*. |
@@ -300,6 +324,13 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Small changes and fixes | the last | 1.0.0 → 1.0.1 |
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
+
+### What changed in 2.2.0
+
+- **Renovue now asks you to sign in**, with Google or with a code sent to your email. It is free for your own home, you sign in once on each PC, and your projects stay on your PC as before. See [Signing in](#signing-in).
+- After signing in, Renovue works **without internet for up to 14 days** at a time.
+- A **profile button** at the top right shows who is signed in, where you can sign out or delete your account.
+- The **tour plays each time you sign in**; untick *Show this tour each time I sign in* on the tour to stop that, and Help has the switch to bring it back.
 
 ### What changed in 2.0.0
 
