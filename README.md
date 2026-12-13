@@ -10,19 +10,110 @@ This repository only hosts the **installers** and the **update feeds** that inst
 
 ## Contents
 
-1. [Which installer do I want?](#which-installer-do-i-want)
-2. [System requirements](#system-requirements)
-3. [Download](#download)
-4. [Install, step by step](#install-step-by-step)
-5. [The "Windows protected your PC" warning](#the-windows-protected-your-pc-warning)
-6. [Updates](#updates)
-7. [Renovue and Renovue Test side by side](#renovue-and-renovue-test-side-by-side)
-8. [Your projects and your data](#your-projects-and-your-data)
-9. [Uninstall](#uninstall)
-10. [Checking a download](#checking-a-download)
-11. [Privacy](#privacy)
-12. [Troubleshooting](#troubleshooting)
-13. [Release history](#release-history)
+1. [What Renovue does (version 2.0.0)](#what-renovue-does-version-200)
+2. [Which installer do I want?](#which-installer-do-i-want)
+3. [System requirements](#system-requirements)
+4. [Download](#download)
+5. [Install, step by step](#install-step-by-step)
+6. [The "Windows protected your PC" warning](#the-windows-protected-your-pc-warning)
+7. [Updates](#updates)
+8. [Renovue and Renovue Test side by side](#renovue-and-renovue-test-side-by-side)
+9. [Your projects and your data](#your-projects-and-your-data)
+10. [Uninstall](#uninstall)
+11. [Checking a download](#checking-a-download)
+12. [Privacy](#privacy)
+13. [Troubleshooting](#troubleshooting)
+14. [Release history](#release-history)
+
+---
+
+## What Renovue does (version 2.0.0)
+
+Everything in the app as of version 2.0.0.
+
+### Drawing the plan
+
+- **Walls to the millimetre** in five types (RC, lightweight, drywall, brick, glass), each marked existing, new or to be hacked.
+- **Rooms** by clicking two corners, by dragging, or by typing a size such as `6000 x 4500`. A rectangular room's width and depth can be typed afterwards and the walls that meet it follow.
+- **Doors, windows and openings**, exact wall face lengths, live rulers and dimensions, and a Measure tool.
+- **Snap to the visible grid**, with Alt held for free placement.
+- **Walls always join properly:** a wall drawn across another is split there, a room can be drawn inside another room, and a plan saved earlier with walls on top of each other is repaired when it is opened.
+- **Open wall ends are ringed** while a room is not enclosed, which shows where the gap is.
+- **Picking in a crowded spot:** the Select tool outlines and names what a click will pick, a second click reaches what lies underneath, and a short list shows everything at that spot.
+- **Room names fit their rooms**, and a **compass** sets which way the home faces.
+
+### 3D view
+
+- **A real-time 3D view lit like a real room:** light bounces between surfaces, corners are softly shaded, polished stone, glass and metal reflect the room, and lit fittings glow.
+- **Orbit, Top view and Fit**, ceilings on or off, and **Before / After / Changes** views of a renovation.
+- **Walk** at eye height with W A S D or the arrow keys, with a you-are-here marker on the plan.
+- **House tour:** the app walks you through every room by itself, through the real doorways, showing each room's name and floor area, with play, pause, back, forward and three paces.
+- **Your own tour route:** move, add and remove the tour's stops on the plan and choose what the tour looks at from each one.
+- **3D view quality:** High, Medium or Low, or Automatic, which measures the computer and picks.
+
+### Daylight and camera
+
+- **The Singapore sun path**, with a time of day slider from 5 am to 11 pm and quick picks (Morning, Noon, Afternoon, Sunset, Night).
+- **Weather:** sunny, partly cloudy or overcast, with a sky and clouds outside the windows.
+- **Sunlight through each window**, with the shadows of the frames. Heavy curtains block it and sheer curtains glow.
+- **Camera settings:** brightness (automatic or fixed), colour style and white balance.
+
+### Finishes and materials
+
+- **Paint, tiles, vinyl, cement, timber, stone, laminate, wallpaper** and more, each swatch a picture of the real pattern.
+- **About 40 tiles at their real sizes** with joints and grout. Mosaics are counted by the sheet they are sold on.
+- **Make a material from a photo** of the real sample: straighten it, set its true size, white-balance it, and choose the joint pattern and grout.
+- **Apply a finish** by dragging it onto the plan or the 3D view, or by selecting a surface and clicking the finish.
+- **A whole room at once:** set every wall, the floor or the ceiling of a room in one step.
+- **Used in this design** lists the finishes already on your surfaces. Materials can be duplicated and deleted.
+
+### Doors and gates
+
+- **About thirty door types** in five groups (Main door, Bedroom, Bathroom, Sliding, Special), each with its size, swing, leaf finish, frame type and finish, hardware and an optional price.
+- **Gates** in seven types, with their own finish, hinge side, kick plate and digital lock plate.
+
+### Carpentry, furniture and fittings
+
+- **Built-in carpentry grouped by room:** entrance, living, kitchen, bedroom, study, wardrobes and storage, bathroom, service yard, appliances and whole home.
+- **Every piece is adjustable:** typical HDB and condo sizes to start from, its own options (doors, drawers, handles, niches, LED strips), and a separate finish for each part.
+- **Floor to ceiling:** tall carpentry reaches the ceiling and follows it, and carpentry backed onto a wall moves with that wall.
+- **About 160 pieces of loose furniture:** seating, tables, beds, storage, rugs, lamps and fans, decor and plants.
+- **Lamps give real light** and can be dimmed or switched off.
+- **My carpentry** keeps your own versions of any piece.
+- **Refuse chute**, drawn as on an HDB floor plan.
+- **Wall features, false ceilings and coves, skirting** in four profiles, **curtains and blinds**, and window panes.
+
+### Lighting and electrical
+
+- **Light fittings:** downlights, spots, pendants, strips, tracks and cove lighting, with lumens, colour temperature, CRI and beam angle.
+- **Fittings grouped by room** with a brightness guide per square metre. Each can be renamed, switched on or off, and deleted.
+- **Electrical points:** sockets, switches, isolators, data and TV points with their heights, and switch-to-light links.
+
+### Presets and compare
+
+- **Presets:** one project holds several complete designs (Option A, Option B…), each with its own plan, finishes, carpentry, lights, time of day and weather.
+- **Switch presets** with a click or Alt+1 to 9, and copy a layout change into other presets when you choose to.
+- **Compare two presets** side by side or under a slider, as Plan + 3D, 3D or Plan, with the cameras linked and the lighting matched.
+- **Four furnished sample homes** (2-room Flexi, 3-room, 4-room and 5-room HDB flats), each in a different interior style.
+
+### Reference board
+
+- **A floating window** for your floor plan, mood pictures and colour scheme: up to 24 pictures, with zoom, pan and an eyedropper that picks a colour out of a picture.
+- **It stays out of the way:** it fades while you draw, and everything on it is saved in the project file.
+
+### Exports
+
+- **Shopping guide (PDF)** to take to the shops and to the contractor: finishes with quantities, doors, lighting and power points, and every piece of carpentry and furniture with a tag, a picture, its finishes, size, quantity and price.
+- **Quantities and cost** (CSV), **electrical and lighting schedule** (CSV), **DXF plan** with furniture on its own layer, and a **PDF report**.
+
+### The app
+
+- **Guided tour** the first time the app is opened, replayable from the Help menu.
+- **Dark and light themes**, and a window layout where nothing jumps when a panel opens.
+- **`.reno` project files** with crash recovery, recent files, and **History** to preview and restore earlier versions.
+- **Undo** for every step.
+- **Automatic updates**, with a "What's new" list of the changes before you update.
+- **Community** menu that opens r/Renovue on Reddit.
 
 ---
 
@@ -113,9 +204,10 @@ You don't need to download new versions by hand. Installed apps **update themsel
    - Renovue Test checks the pre-release **test-latest** (`test.yml`).
 2. A newer version **downloads in the background** while you keep working.
 3. When it's ready, a notice appears at the bottom: **"Renovue X.Y.Z is ready to install · Restart now"**.
-   - **Restart now:** if you have unsaved changes, Renovue first asks whether to save them. Then it closes, installs the update (no wizard) and opens again.
+   - **Restart now:** Renovue keeps your work without asking (a saved project is saved to its file, and one you have not saved yet comes back exactly as you left it), then closes, installs the update (no wizard) and opens again.
    - **Ignore it:** the update installs automatically the next time you close Renovue.
 4. **Help → About Renovue** shows your version, your channel (Production / Test) and the update status. **Help → Check for updates** checks immediately.
+5. **What's new:** while an update is downloading or waiting, **Help → About Renovue** lists what was added, improved and fixed in it, for every version between yours and the new one, next to **Restart and update**. (This list arrived in version 1.9.11; an older copy updates without showing it, and shows it from then on.)
 
 Updates never touch your project files, recent-files list or settings.
 
@@ -140,7 +232,7 @@ Both can open the same `.reno` project files. One caution: if **Renovue Test** s
 
 ## Your projects and your data
 
-- **Projects** are `.reno` files, saved wherever you choose (*File → Save*, `Ctrl+S`). A `.reno` file contains the plan, all finishes including your material photos, presets, the photos you have rendered and a preview thumbnail: one file to copy, back up or email.
+- **Projects** are `.reno` files, saved wherever you choose (*File → Save*, `Ctrl+S`). A `.reno` file contains the plan, all finishes including your material photos, presets, the reference board and a preview thumbnail: one file to copy, back up or email.
 - **Safe saving:** each save writes a temporary file first and keeps the previous version next to it as `YourProject.reno.bak`.
 - **Crash recovery:** every 30 seconds Renovue keeps a recovery copy of your work in its data folder. If the app closes unexpectedly, the next start offers **Restore unsaved work?**.
 - **Recent files:** *File → Recent* and the Windows jump list.
@@ -193,9 +285,6 @@ The output must match the `sha512:` line in the release's `.yml`.
 | No update arrives | **Help → About** shows the status. Check your internet connection; see `updates.log` in `%APPDATA%\Renovue`. |
 | *"Saved by a newer version of Renovue"* | The file was saved by a newer version (often Renovue Test). Update Renovue, or open it in Renovue Test. |
 | Double-clicking a `.reno` opens nothing / the wrong app | Right-click the file → **Open with → Choose another app → Renovue**, tick *Always use this app*. |
-| *Render photo* says the graphics cannot run it | Update your graphics driver (the photo renderer needs a feature called WebGPU). On an old computer, use *Keep a picture of the 3D view instead*. |
-| *Render photo* stops part-way | The graphics card most likely ran out of memory. Choose a smaller size and close other 3D programs. |
-| A rendered photo is too dark or too bright | Move the **Brightness** slider under the photo, then **Download**. Nothing is rendered again. |
 | Lost work after a crash | Start Renovue again and choose **Restore** when asked. Also look for `YourProject.reno.bak` next to your file. |
 
 ---
@@ -211,6 +300,46 @@ Since version **1.0.0**, every build, Renovue and Renovue Test alike, is numbere
 | Small changes and fixes | the last | 1.0.0 → 1.0.1 |
 | Large changes and new features | the middle | 1.0.1 → 1.1.0 |
 | A new major version | the first | 1.4.2 → 2.0.0 (decided by the developer) |
+
+### What changed in 2.0.0
+
+The second major version. It brings to Renovue everything tried in Renovue Test since 1.7.3.
+
+New:
+
+- **House tour.** A button beside Walk in the 3D view walks you through the whole home by itself, room by room, through the real doorways. It shows each room's name and floor area, and has play, pause, back, forward, three paces and a bar of the whole tour to jump along.
+- **Your own tour route.** Route, beside House tour, shows the tour's stops as numbered dots on the plan. Drag a dot to move a stop, double-click the plan to add one, and turn the view cone to choose what the tour looks at.
+- **A door library.** About thirty doors fitted in Singapore homes, in five groups (Main door, Bedroom, Bathroom, Sliding and Special), each with its own properties: type, size, swing, leaf finish, frame type and finish, hardware and an optional price.
+- **Gates.** Switch on a gate for any door and choose from seven types, with its own hinge side and finish, a kick plate and a digital lock plate.
+- **Shopping guide.** **File › Export shopping guide (PDF)** makes a document to take to the shops and to your contractor: the finishes with their quantities, the doors, the lighting and power points, and every piece of carpentry and furniture with a tag, a small picture, its finishes, size, quantity and price.
+- **Prices.** Carpentry and furniture can each carry a price in S$, which the shopping guide adds up.
+- **45 more pieces of carpentry**, grouped in the order you walk through a home: Entrance, Living, Kitchen, Bedroom, Study, Bathroom, Service yard and Whole home.
+- **About 40 tiles** at their real sizes with joints, where there were 4, and **mosaics counted by the sheet**.
+- **Rooms by size.** The Room tool draws by clicking or dragging and takes a typed size; a rectangular room's width and depth can be typed in its properties.
+- **A whole room at once.** Walls finish sets every wall of a room in one step, and the floor and ceiling finish can be chosen there too.
+- **Floor to ceiling carpentry**, and carpentry that moves with the wall it is backed onto.
+- **Fit** in the 3D view, a **you-are-here** dot on the plan while walking, and the **Camera menu** in the compare view.
+- **What's new.** When an update is waiting, Help › About lists what was added, improved and fixed in it.
+
+Improved:
+
+- **Compare** takes exactly two presets, opens both looking straight down on the home, lights them alike, draws the two plans at one scale, and covers each side with the preset's picture while it loads.
+- **New preset** makes a copy in one step, and the Presets panel is laid out afresh.
+- **Nothing jumps** when a panel opens or something is selected, and every properties form lines up the same way.
+- **Carpentry and Materials categories start folded**, with a Carpentry / Furniture switch and *Used in this design* at the top of Materials.
+- **Walls:** clicking a wall in the plan picks the face on the side you clicked, named by the room it looks into, and Materials lists only the finishes that suit what is selected.
+- **Walk** starts in a clear spot at eye height, moves at a walking pace and remembers where you last stood.
+- **Picking things in a crowded plan** is easier: the Select tool shows what a click will pick, and a second click reaches what lies underneath.
+- **Restart and update** keeps your work without asking.
+- **Render photo has been removed.** The live 3D view, with its daylight and camera settings, is now the one picture of your design.
+
+Fixed:
+
+- A new empty project is really empty.
+- Tile and stone are offered for skirting again.
+- Ceilings stay on in both compare panes while walking.
+
+Projects saved with earlier versions open as before.
 
 ### What changed in 1.5.4 (Renovue Test)
 
